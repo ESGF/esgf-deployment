@@ -2,7 +2,7 @@
 
 **Community resources for deploying and integrating ESGF services**
 
-> **Status:** Preliminary draft, under review.
+> **Status:** Initial release. Resources under active development.
 
 ## Overview
 
